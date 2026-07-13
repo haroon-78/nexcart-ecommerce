@@ -1,11 +1,14 @@
-import React from 'react'
+import { SignInButton } from "@clerk/nextjs";
+import React from "react";
 
 function SignIn() {
   return (
-    <button className='text-sm font-semibold hover:text-dark hoverEffect'>
-      SignIn
-    </button>
-  )
+    <SignInButton>
+      <button className="text-sm font-semibold hover:text-dark hoverEffect">
+        SignIn
+      </button>
+    </SignInButton>
+  );
 }
 
-export default SignIn
+export default SignIn;
